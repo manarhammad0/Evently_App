@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- اللون عندما يكون العنصر مختاراً (Checked) -->
+    <item android:color="#853F91"
+        android:state_checked="true" />
+    <!-- اللون الافتراضي (غير مختار) -->
+    <item android:color="#808080" /> <!-- رمادي -->
+</selector>

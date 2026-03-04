@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home"
+        android:title="الرئيسية" />
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/chat"
+        android:title="المحادثة" />
+    <item
+        android:id="@+id/nav_book"
+        android:icon="@drawable/offers"
+        android:title="الحجوزات" />
+    <item
+        android:id="@+id/nav_fav"
+        android:icon="@drawable/kid_star"
+        android:title="المفضلة" />
+    <item
+        android:id="@+id/nav_person"
+        android:icon="@drawable/person"
+        android:title="الاعدادات " />
+</menu>
